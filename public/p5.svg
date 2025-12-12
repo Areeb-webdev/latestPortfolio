@@ -1,0 +1,55 @@
+<svg width="500" height="400" viewBox="0 0 500 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background gradient -->
+  <defs>
+    <linearGradient id="skyGradient" x1="0" y1="0" x2="0" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="cloudGradient" x1="0" y1="0" x2="0" y2="1" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E0E7FF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sky background -->
+  <rect width="500" height="400" fill="url(#skyGradient)" rx="20"/>
+
+  <!-- Sun -->
+  <circle cx="400" cy="80" r="40" fill="#FCD34D" opacity="0.9">
+    <animate attributeName="r" values="40;45;40" dur="3s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Large cloud -->
+  <g opacity="0.95">
+    <ellipse cx="180" cy="120" rx="50" ry="35" fill="url(#cloudGradient)"/>
+    <ellipse cx="220" cy="115" rx="55" ry="40" fill="url(#cloudGradient)"/>
+    <ellipse cx="160" cy="115" rx="40" ry="30" fill="url(#cloudGradient)"/>
+    <ellipse cx="200" cy="100" rx="45" ry="35" fill="url(#cloudGradient)"/>
+  </g>
+
+  <!-- Small cloud -->
+  <g opacity="0.9">
+    <ellipse cx="350" cy="180" rx="35" ry="25" fill="url(#cloudGradient)"/>
+    <ellipse cx="375" cy="175" rx="40" ry="28" fill="url(#cloudGradient)"/>
+    <ellipse cx="360" cy="165" rx="30" ry="22" fill="url(#cloudGradient)"/>
+  </g>
+
+  <!-- Weather card -->
+  <rect x="100" y="200" width="300" height="150" rx="20" fill="rgba(255, 255, 255, 0.2)" stroke="rgba(255, 255, 255, 0.4)" stroke-width="2"/>
+
+  <!-- Temperature display -->
+  <text x="250" y="260" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="white" text-anchor="middle">28°C</text>
+
+  <!-- Location -->
+  <text x="250" y="295" font-family="Arial, sans-serif" font-size="20" fill="rgba(255, 255, 255, 0.9)" text-anchor="middle">Sunny Day</text>
+
+  <!-- Details -->
+  <g>
+    <text x="140" y="330" font-family="Arial, sans-serif" font-size="14" fill="rgba(255, 255, 255, 0.8)">Humidity: 65%</text>
+    <text x="280" y="330" font-family="Arial, sans-serif" font-size="14" fill="rgba(255, 255, 255, 0.8)">Wind: 12 km/h</text>
+  </g>
+
+  <!-- Weather icon indicators -->
+  <circle cx="130" cy="240" r="8" fill="#FCD34D" opacity="0.8"/>
+  <circle cx="370" cy="240" r="8" fill="#60A5FA" opacity="0.8"/>
+</svg>
