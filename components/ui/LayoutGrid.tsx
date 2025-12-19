@@ -7,7 +7,7 @@ import { Button } from "./MovingBorders";
 
 type Card = {
   id: number;
-  content: JSX.Element | React.ReactNode | string;
+  content: React.ReactNode | string;
   className: string;
   thumbnail: string;
 };
@@ -79,7 +79,7 @@ export const LayoutGrid = ({ cards }: { cards: Card[] }) => {
 };
 
 const BlurImage = ({ card }: { card: Card }) => {
-  const [loaded, setLoaded] = useState(false);
+  const [loaded, setLoaded] = useState<boolean>(false);
   return (
     <Image
       src={card.thumbnail}

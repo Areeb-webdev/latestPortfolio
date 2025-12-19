@@ -35,10 +35,10 @@ export const BackgroundGradientAnimation = ({
 }) => {
   const interactiveRef = useRef<HTMLDivElement>(null);
 
-  const [curX, setCurX] = useState(0);
-  const [curY, setCurY] = useState(0);
-  const [tgX, setTgX] = useState(0);
-  const [tgY, setTgY] = useState(0);
+  const [curX, setCurX] = useState<number>(0);
+  const [curY, setCurY] = useState<number>(0);
+  const [tgX, setTgX] = useState<number>(0);
+  const [tgY, setTgY] = useState<number>(0);
   useEffect(() => {
     document.body.style.setProperty(
       "--gradient-background-start",
@@ -81,7 +81,7 @@ export const BackgroundGradientAnimation = ({
     }
   };
 
-  const [isSafari, setIsSafari] = useState(false);
+  const [isSafari, setIsSafari] = useState<boolean>(false);
   useEffect(() => {
     setIsSafari(/^((?!chrome|android).)*safari/i.test(navigator.userAgent));
   }, []);

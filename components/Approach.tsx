@@ -1,7 +1,7 @@
 import React from "react";
 import { AnimatePresence, motion } from "framer-motion";
 
-import { CanvasRevealEffect } from "./ui/CanvasRevealEffect";
+// import { CanvasRevealEffect } from "./ui/CanvasRevealEffect";
 
 const Approach = () => {
   return (
@@ -17,18 +17,19 @@ const Approach = () => {
           icon={<AceternityIcon order="Phase 1" />}
           des="We'll discuss your project vision, target audience, and required features. I'll outline the structure, navigation, and core UI/UX elements needed to build a smooth and modern front-end experience."
         >
-          <CanvasRevealEffect
+          {/* <CanvasRevealEffect
             animationSpeed={5.1}
             // add these classed for the border rounded overflowing -> rounded-3xl overflow-hidden
             containerClassName="bg-emerald-900 rounded-3xl overflow-hidden"
-          />
+          /> */}
+          <div className="absolute inset-0 bg-emerald-900/20 rounded-3xl" />
         </Card>
         <Card
           title="Development & Progress Update"
           icon={<AceternityIcon order="Phase 2" />}
           des="Once the plan is set, I start coding the front-end with clean, responsive layouts. I share updates regularly, from early UI sketches to polished interactive components, so you stay involved at every step."
         >
-          <CanvasRevealEffect
+          {/* <CanvasRevealEffect
             animationSpeed={3}
             // change bg-black to bg-pink-900
             containerClassName="bg-pink-900 rounded-3xl overflow-hidden"
@@ -38,21 +39,20 @@ const Approach = () => {
               [221, 255, 247],
             ]}
             dotSize={2}
-          />
-          {/* Radial gradient for the cute fade */}
-          {/* remove this one */}
-          {/* <div className="absolute inset-0 [mask-image:radial-gradient(400px_at_center,white,transparent)] bg-black/50 dark:bg-black/90" /> */}
+          /> */}
+          <div className="absolute inset-0 bg-pink-900/20 rounded-3xl" />
         </Card>
         <Card
           title="Development & Launch"
           icon={<AceternityIcon order="Phase 3" />}
           des="This is where the final build comes together. I convert the approved design into fast, responsive, and functional front-end code — ensuring your website works perfectly across all devices before launch."
         >
-          <CanvasRevealEffect
+          {/* <CanvasRevealEffect
             animationSpeed={3}
             containerClassName="bg-sky-600 rounded-3xl overflow-hidden"
             colors={[[125, 211, 252]]}
-          />
+          /> */}
+          <div className="absolute inset-0 bg-sky-600/20 rounded-3xl" />
         </Card>
       </div>
     </section>
@@ -73,7 +73,7 @@ const Card = ({
   children?: React.ReactNode;
   des: string;
 }) => {
-  const [hovered, setHovered] = React.useState(false);
+  const [hovered, setHovered] = React.useState<boolean>(false);
   return (
     <div
       onMouseEnter={() => setHovered(true)}
@@ -179,7 +179,7 @@ const AceternityIcon = ({ order }: { order: string }) => {
   );
 };
 
-export const Icon = ({ className, ...rest }: any) => {
+export const Icon = ({ className, ...rest }: { className?: string; [key: string]: any }) => {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"

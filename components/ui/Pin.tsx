@@ -17,7 +17,7 @@ export const PinContainer = ({
   className?: string;
   containerClassName?: string;
 }) => {
-  const [transform, setTransform] = useState(
+  const [transform, setTransform] = useState<string>(
     "translate(-50%,-50%) rotateX(0deg)"
   );
 
